@@ -1,0 +1,13 @@
+[2m2026-12-02T17:03:27.733892Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'zebar'. Make sure the program exists and is accessible from your shell. Error: Operazione annullata dall'utente. (0x800704C7)
+[2m2026-12-02T17:09:21.548630Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Platform error: Another instance of the application is already running.
+[2m2026-12-12T07:46:28.363104Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Platform error: Another instance of the application is already running.
+[2m2026-12-12T08:59:27.214524Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.startup_commands: unrecognized subcommand
+ at line 4 column 21
+[2m2026-12-12T08:59:50.066937Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m general.shutdown_commands: unrecognized subcommand
+ at line 8 column 22
+[2m2026-12-14T18:26:48.064211Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Platform error: Another instance of the application is already running.
+[2m2026-12-14T19:20:49.328496Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'glaze-autotiler.exe'. Make sure the program exists and is accessible from your shell. Error: Operazione annullata dall'utente. (0x800704C7)
+[2m2026-12-14T20:00:57.228844Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'glaze-autotiler.exe'. Make sure the program exists and is accessible from your shell. Error: Operazione annullata dall'utente. (0x800704C7)
+[2m2026-12-14T20:04:07.083488Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'glaze-autotiler.exe'. Make sure the program exists and is accessible from your shell. Error: Operazione annullata dall'utente. (0x800704C7)
+[2m2026-12-14T20:14:57.098334Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'glaze-autotiler.exe'. Make sure the program exists and is accessible from your shell. Error: Operazione annullata dall'utente. (0x800704C7)
+[2m2026-12-14T20:16:31.936122Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Shell exec failed for 'glaze-autotiler.exe'. Make sure the program exists and is accessible from your shell. Error: Operazione annullata dall'utente. (0x800704C7)
